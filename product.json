@@ -1,0 +1,115 @@
+{
+  "name": "PdfMend",
+  "shortName": "PdfMend",
+  "tagline": "Local PDF toolbox with optional AI summaries",
+  "description": "Merge, split, compact, and extract text from PDFs on your device, and bring your own Gemini key for AI summaries and answers. v1 has no OCR, so text extraction reads an existing text layer. Files stay on your device. No servers, no accounts, no telemetry.",
+  "theme": "#2563eb",
+  "category": "Tools",
+  "price": 14.99,
+  "currency": "USD",
+  "platforms": [
+    "PWA",
+    "Microsoft Store"
+  ],
+  "iconShape": "doc",
+  "free": {
+    "text": "Unlimited local merge, split, and compact, plus up to ~20 AI summaries per month",
+    "aiLimit": "up to ~20 AI summaries per month"
+  },
+  "pro": {
+    "text": "Everything in Free, unlimited AI summaries and export of processed files",
+    "price": "$14.99 once"
+  },
+  "features": [
+    "Merge multiple PDFs on your device, in the order you choose",
+    "Split a PDF by page range",
+    "Compact the file structure (re-saves locally; size change depends on the source file)",
+    "Extract text from an existing text layer (v1 has no OCR)",
+    "AI summary and answers from the document you provide (bring your own Gemini key)",
+    "Export processed files and extracted text (Pro)",
+    "All files stay on your device (IndexedDB, offline first)",
+    "Installable PWA (Windows, macOS, Linux, Android, iOS browsers)"
+  ],
+  "facts": [
+    {
+      "label": "Storage",
+      "value": "100% on-device (IndexedDB); PDFs are never uploaded"
+    },
+    {
+      "label": "AI",
+      "value": "Bring-your-own-key Gemini - we are not in the middle"
+    },
+    {
+      "label": "Tools",
+      "value": "File tool - not a signing, notarization, or legal service"
+    },
+    {
+      "label": "Price",
+      "value": "$14.99 one-time (Pro); Free tier with soft limits"
+    },
+    {
+      "label": "Privacy",
+      "value": "No servers, no accounts, no telemetry"
+    }
+  ],
+  "comparison": {
+    "title": "PdfMend vs subscription tools",
+    "headers": [
+      "PdfMend",
+      "Subscription tools"
+    ],
+    "rows": [
+      [
+        "$14.99 once",
+        "$10-30/month"
+      ],
+      [
+        "100% on-device",
+        "Cloud account required"
+      ],
+      [
+        "AI with your own key",
+        "AI bundled in the subscription"
+      ]
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is PdfMend a signing or legal service?",
+      "a": "No. PdfMend is a local PDF toolbox that merges, splits, compresses, and extracts text from PDF files on your device. It does not store PDFs in the cloud, does not provide e-signature, notarization, certification, or legal document services, and is not a substitute for professional or legal review. Verify important documents before acting on them."
+    },
+    {
+      "q": "Does PdfMend do OCR?",
+      "a": "No. v1 text extraction reads only an existing text layer. Scanned pages without a text layer come back empty; PdfMend does not add OCR."
+    },
+    {
+      "q": "Where is my data stored?",
+      "a": "On your device in IndexedDB. PDF files are never uploaded to us, and the app works offline."
+    },
+    {
+      "q": "How does the AI summary work?",
+      "a": "It uses a bring-your-own-key model. The extracted text is sent straight from your browser to the provider you configure (Gemini); we are not in the middle and we do not store the request."
+    },
+    {
+      "q": "How much is Pro?",
+      "a": "$14.99 one-time, no subscription."
+    }
+  ],
+  "differentiator": "One-time price + a fully on-device tool + a local PDF toolbox with AI summaries.",
+  "keywords": [
+    "pdf merge",
+    "pdf split",
+    "pdf compact",
+    "extract pdf text",
+    "pdf toolbox",
+    "local",
+    "offline",
+    "privacy",
+    "ai pdf summary",
+    "pdf tools"
+  ],
+  "jsonldType": "SoftwareApplication",
+  "social": "PdfMend: Local PDF toolbox with optional AI summaries, $14.99 once.",
+  "ai": "Google Gemini (bring your own key)",
+  "crossLinks": []
+}
