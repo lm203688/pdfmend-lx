@@ -1,13 +1,13 @@
 {
   "name": "PdfMend",
   "short_name": "PdfMend",
-  "description": "Import a CSV, get column summaries and quick charts, and bring your own Gemini key to ask questions about your data and get insights. All data stays on your device. No servers, no accounts, no telemetry.",
+  "description": "Merge, split, compact, and extract text from PDFs on your device, and bring your own Gemini key for AI summaries and answers. v1 has no OCR, so text extraction reads an existing text layer. Files stay on your device. No servers, no accounts, no telemetry.",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#f7f8fb",
   "theme_color": "#2563eb",
   "orientation": "any",
-  "categories": ["education", "productivity"],
+  "categories": ["tools","productivity"],
   "icons": [
     { "src": "icons/icon-44.svg", "sizes": "44x44", "type": "image/svg+xml", "purpose": "any" },
     { "src": "icons/icon-192.svg", "sizes": "192x192", "type": "image/svg+xml", "purpose": "any" },
